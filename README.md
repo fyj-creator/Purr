@@ -4,11 +4,13 @@
 
 <p align="center"><img src="images/states.png" width="720" alt="The five cat states: working, done, idle, needs you, offline"></p>
 
-A little pixel cat in your Mac menu bar that shows what the Claude desktop app is doing (Chat and Cowork).
+A little pixel cat in your Mac menu bar or Windows system tray that shows what the Claude desktop app is doing (Chat and Cowork).
 
-**[Download the latest Purr.zip](https://github.com/fyj-creator/Purr/releases/latest/download/Purr.zip)**
+**Mac: [Download Purr.zip](https://github.com/fyj-creator/Purr/releases/latest/download/Purr.zip)** · Apple Silicon Mac (M1 or newer), macOS 13 or later.
 
-You need an Apple Silicon Mac (M1 or newer) with macOS 13 or later, and the Claude desktop app.
+**Windows (new, beta): [Download Purr-Windows.zip](https://github.com/fyj-creator/Purr/releases/latest/download/Purr-Windows.zip)** · Windows 10 or 11. See [Windows](#windows).
+
+You also need the Claude desktop app.
 
 ## What the cat means
 
@@ -22,7 +24,7 @@ You need an Apple Silicon Mac (M1 or newer) with macOS 13 or later, and the Clau
 
 Click the cat to open its panel: a starry night scene, what Claude is doing right now, today's stats and recent steps.
 
-## How to open
+## How to open (Mac)
 
 Prefer a one-page printable guide? Get the **[How to open PDF](Purr-How-to-open.pdf)**.
 
@@ -53,6 +55,19 @@ Look at the top-right of your screen. Use the **⚙︎** button in the panel to 
 ## Updating
 
 Click the cat, then the **↻** button at the bottom of the panel (or **⚙︎** → **Check for updates…**). If a newer version exists, press **Install**. Purr downloads it, checks it, replaces itself and reopens.
+
+## Windows
+
+Purr for Windows is new. It works the same way, but the cat lives in the system tray next to the clock.
+
+1. Download **Purr-Windows.zip**, right-click it and choose **Extract All…**, then double-click **Purr.exe**.
+2. If Windows says **"Windows protected your PC"**, click **More info**, then **Run anyway**. Purr isn't from the Microsoft Store, so Windows asks once.
+3. Purr installs itself (to your user folder, no admin needed), adds itself to the Start menu and starts with Windows. You can delete the download afterwards.
+4. Find the cat next to the clock. If it isn't there, click the **^** arrow and drag the cat onto the taskbar.
+
+Click the cat for the panel. Right-click it (or use the gear in the panel) for notifications, sounds, **Open at login**, **Check for updates…**, **Copy debug info** and **Uninstall Purr…**. Updates work the same as on Mac: press **↻** in the panel.
+
+Something not right, like the cat not turning yellow or red? Right-click the cat → **Copy debug info** and send it to us; it lists what Purr could read from the Claude window.
 
 ## Troubleshooting
 
