@@ -4,7 +4,7 @@
 
 <p align="center"><img src="images/states.png" width="720" alt="The five cat states: working, done, idle, needs you, offline"></p>
 
-A little pixel cat in your Mac menu bar or Windows system tray that shows what the Claude desktop app is doing (Chat and Cowork).
+A little pixel cat in your Mac menu bar or Windows system tray that shows what the Claude desktop app is doing (Chat and Cowork). On Mac it can watch the **Gemini** app too, with a second, blue cat.
 
 **Mac: [Download Purr.zip](https://github.com/fyj-creator/Purr/releases/latest/download/Purr.zip)** · Apple Silicon Mac (M1 or newer), macOS 13 or later.
 
@@ -18,11 +18,21 @@ You also need the Claude desktop app.
 |---|---|---|
 | <img src="images/working.png" width="72" alt="working"> | **Yellow, walking** | Claude is working (with a short status and timer) |
 | <img src="images/done.png" width="72" alt="done"> | **Green with a heart** | Claude just finished (shown for 10 seconds) |
-| <img src="images/idle.png" width="72" alt="idle"> | **White** | Claude is open and idle |
+| <img src="images/idle.png" width="72" alt="idle"> | **Soft pink** | Claude is open and idle |
 | <img src="images/needs.png" width="72" alt="needs"> | **Red** | Claude is waiting for your permission |
 | <img src="images/offline.png" width="72" alt="offline"> | **Faint, asleep** | Claude is closed, or Purr has no access yet |
 
 Click the cat to open its panel: a starry night scene, what Claude is doing right now, today's stats and recent steps.
+
+## Gemini too (Mac)
+
+<img src="images/gemini.png" width="72" alt="Gemini's blue cat" align="right">
+
+If you also use the **Gemini** Mac app, Purr shows a second cat for it, right next to Claude's. Gemini's cat is **blue** when idle and uses the same colours as Claude's when it works (yellow) or finishes (green with a heart). It only appears while the Gemini app is open.
+
+The panel then shows Claude on the left and Gemini on the right, and the recent list marks each step with "Claude" or "Gemini". Don't want it? Click the cat → **⚙︎** → turn off **Watch the Gemini app too**.
+
+Purr checks only Gemini's Send/Stop button, so watching Gemini costs almost nothing.
 
 ## How to open (Mac)
 
