@@ -18,7 +18,7 @@ You also need the Claude desktop app.
 |---|---|---|
 | <img src="images/working.png" width="72" alt="working"> | **Yellow, walking** | Claude is working (with a short status and timer) |
 | <img src="images/done.png" width="72" alt="done"> | **Green with a heart** | Claude just finished (shown for 10 seconds) |
-| <img src="images/idle.png" width="72" alt="idle"> | **Soft pink** | Claude is open and idle |
+| <img src="images/idle.png" width="72" alt="idle"> | **Pink** | Claude is open and idle |
 | <img src="images/needs.png" width="72" alt="needs"> | **Red** | Claude is waiting for your permission |
 | <img src="images/offline.png" width="72" alt="offline"> | **Faint, asleep** | Claude is closed, or Purr has no access yet |
 
